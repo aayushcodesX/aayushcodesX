@@ -1,6 +1,6 @@
 # Hi 👋, I'm Aayush!
 
-### A budding Html developer
+### A Self-taught developer
 
 - 🌱 I'm currently learning **Javascript**
 
